@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#010417">
   <meta name="description" content="Allianze Media manages Google, Meta, LinkedIn and TikTok campaigns for businesses in the UAE and GCC, from strategy to conversion tracking and optimization.">
   <title>Performance Marketing | Allianze Media</title>
+  <link rel="preload" href="assets/mango-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="performance-marketing.css">
   <script src="performance-marketing.js" defer></script>
@@ -17,224 +18,219 @@
       <a class="brand" href="https://allianzemedia.com/">
         <img src="assets/allianze-logo.png" alt="Allianze Media" width="792" height="200">
       </a>
-      <nav class="header-nav" aria-label="Page navigation">
-        <a href="#channels">Channels</a>
-        <a href="#approach">Our approach</a>
-        <a href="#results">Results</a>
+
+      <nav id="navigation" class="header-nav" aria-label="Main navigation">
+        <a href="https://allianzemedia.com/">Home</a>
+        <a href="https://allianzemedia.com/who-we-are/">Who we are</a>
+        <a href="https://allianzemedia.com/works/">Our Portfolio</a>
+        <a href="https://allianzemedia.com/services/" aria-current="true">Our Services</a>
+        <a href="https://allianzemedia.com/blog/">Blogs</a>
+        <a class="mobile-contact" href="https://allianzemedia.com/contact/">Book an Appointment</a>
       </nav>
-      <a class="button button-small" href="https://allianzemedia.com/contact/">Book an appointment</a>
+      <a class="button" href="https://allianzemedia.com/contact/">Book an Appointment</a>
+      <button class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span></span></button>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title" data-hero>
-      <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="https://allianzemedia.com/services/">Services</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Performance Marketing</span>
-        </nav>
-
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="hero-label">Performance marketing</p>
-            <h1 id="hero-title">Make every ad dirham <em>count.</em></h1>
-            <p class="hero-intro">Reach the right people and turn more of that attention into leads and sales. Allianze Media manages paid campaigns for businesses across the UAE and GCC.</p>
-            <div class="actions">
-              <a class="button" href="https://allianzemedia.com/contact/">Get a free growth audit</a>
-              <a class="button button-outline" href="#results">See client results</a>
-            </div>
-          </div>
-
-          <figure class="hero-visual" aria-labelledby="dashboard-title">
-            <figcaption class="dashboard-top">
-              <span id="dashboard-title">Campaign performance</span><span class="sample-label">Illustrative data</span>
-            </figcaption>
-            <div class="dashboard-summary">
-              <div><span>Qualified leads</span><strong>68</strong></div>
-              <p>Week 6 <span>↑ from 24 in week 1</span></p>
-            </div>
-            <ol class="lead-chart" role="list" aria-label="Sample qualified leads by week">
-              <li aria-label="Week 1, 24 leads"><span class="lead-bar" style="--value: 35%; --delay: 0ms"></span><span>W1</span></li>
-              <li aria-label="Week 2, 32 leads"><span class="lead-bar" style="--value: 47%; --delay: 85ms"></span><span>W2</span></li>
-              <li aria-label="Week 3, 28 leads"><span class="lead-bar" style="--value: 41%; --delay: 170ms"></span><span>W3</span></li>
-              <li aria-label="Week 4, 43 leads"><span class="lead-bar" style="--value: 63%; --delay: 255ms"></span><span>W4</span></li>
-              <li aria-label="Week 5, 54 leads"><span class="lead-bar" style="--value: 79%; --delay: 340ms"></span><span>W5</span></li>
-              <li aria-label="Week 6, 68 leads"><span class="lead-bar" style="--value: 100%; --delay: 425ms"></span><span>W6</span></li>
-            </ol>
-            <div class="dashboard-foot">
-              <span>Conversion event · Lead form</span>
-              <button class="motion-preview" type="button" data-play-animation hidden>Replay animation</button>
-            </div>
-          </figure>
-        </div>
-
-        <nav class="platform-strip" aria-label="Advertising channels">
-          <span>Campaign platforms</span>
-          <a href="#google">Google Ads</a>
-          <a href="#meta">Meta Ads</a>
-          <a href="#linkedin">LinkedIn Ads</a>
-          <a href="#tiktok">TikTok Ads</a>
-        </nav>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title"><span>Performance</span> Marketing</h1>
+        <p>We manage paid campaigns across the UAE and GCC, tracking every step from the first click to a booked appointment or a sale.</p>
+        <a class="button" href="https://allianzemedia.com/contact/">Get a free growth audit</a>
       </div>
-    </section>
 
-    <section class="section navy" id="campaign-goals" aria-labelledby="goals-title">
-      <div class="wrap goal-grid">
-        <div class="section-copy" data-reveal>
-          <p class="eyebrow">Your campaign goal</p>
-          <h2 id="goals-title">What do you want to grow?</h2>
-          <p>See how the campaign, landing page and reporting change depending on your goal.</p>
-          <div class="goal-tabs" data-goal-tabs hidden>
-            <button type="button" id="tab-leads" data-panel="goal-leads">Qualified leads</button>
-            <button type="button" id="tab-sales" data-panel="goal-sales">Online sales</button>
-            <button type="button" id="tab-pipeline" data-panel="goal-pipeline">B2B pipeline</button>
-          </div>
-        </div>
-        <div class="goal-panels" data-reveal>
-          <article class="goal-panel" id="goal-leads">
-            <h3>Turn interest into enquiries.</h3>
-            <p>Capture high-intent searches and use paid social to re-engage potential customers. Give people a clear next step, such as a call, form submission or appointment.</p>
-            <dl><div><dt>Typical channels</dt><dd>Google Search and Meta</dd></div><div><dt>Measure</dt><dd>Qualified leads, cost per lead and bookings</dd></div></dl>
-          </article>
-          <article class="goal-panel" id="goal-sales">
-            <h3>Turn product discovery into sales.</h3>
-            <p>Promote priority products with search, shopping and paid social. Test the offer, creative and product page, then retarget shoppers who have shown interest.</p>
-            <dl><div><dt>Typical channels</dt><dd>Google Shopping, Meta and TikTok</dd></div><div><dt>Measure</dt><dd>Purchases, acquisition cost and return on ad spend</dd></div></dl>
-          </article>
-          <article class="goal-panel" id="goal-pipeline">
-            <h3>Reach the people who make buying decisions.</h3>
-            <p>Build campaigns around target industries, roles and accounts. Ask enough on the lead form to help sales teams prioritize follow-up.</p>
-            <dl><div><dt>Typical channels</dt><dd>LinkedIn and Google Search</dd></div><div><dt>Measure</dt><dd>Qualified meetings and opportunities</dd></div></dl>
-          </article>
-        </div>
+      <div class="art">
+        <img src="assets/strategy.png" alt="" fetchpriority="high">
+        <a class="seal" href="#results" aria-label="View client results">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="rim" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+            <text><textPath href="#rim" textLength="275">VIEW CLIENT RESULTS &#10038; VIEW CLIENT RESULTS &#10038; </textPath></text>
+          </svg>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v39M7 26l17 17 17-17" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </a>
       </div>
     </section>
 
     <section class="section wrap" id="channels" aria-labelledby="channels-title">
-      <div class="section-heading" data-reveal>
+      <div class="section-heading">
         <div>
           <p class="eyebrow">Paid media channels</p>
-          <h2 id="channels-title">Reach customers where they decide.</h2>
+          <h2 id="channels-title">Where we <span>advertise</span></h2>
         </div>
-        <p>We select platforms around audience intent, available creative and your budget. Each channel has a role in the campaign.</p>
+        <p>See how one coffee brand could reach different customers across four platforms.</p>
       </div>
-      <div class="channel-grid">
-        <article class="channel" id="google" data-reveal>
-          <p class="channel-type">Search and shopping</p>
-          <h3>Google Ads</h3>
-          <p>Show up when people are actively searching for a product or service like yours.</p>
+      <nav class="platforms" aria-label="Explore ad platforms"><a href="#google"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="#FBBC04" d="M3 24 15 3l8 5-12 21z"/><circle fill="#34A853" cx="7.2" cy="26" r="5.2"/><path stroke="#4285F4" stroke-width="10.4" stroke-linecap="round" d="M17 6 29 26"/></svg>Google Ads</a>
+<a href="#meta"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="none" stroke="#0866ff" stroke-width="3.7" d="M17 17C13 11 11 7 8 7 3 7 1 17 1 21c0 7 6 8 10 3L21 10C28 1 33 16 33 21c0 7-6 8-10 3Z"/></svg>Meta Ads</a>
+<a href="#linkedin"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="2" width="30" height="30" rx="3" fill="#0a66c2"/><circle fill="white" cx="9" cy="9" r="2.5"/><path fill="white" d="M7 13h4v14H7zm7 0h4v2q2-3 5-2.5 5 0 5 6V27h-4.5v-8q0-3-2.5-3t-2.5 3v8H14z"/></svg>LinkedIn Ads</a>
+<a href="#tiktok"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M20 3v18a7 7 0 1 1-7-7M20 3q1 9 10 10" fill="none" stroke="currentColor" stroke-width="5.5"/></svg>TikTok Ads</a>
+</nav>
+      
+      <article class="channel" id="google" aria-label="Google Ads">
+        <div class="demo" aria-hidden="true">
+          <div class="search-demo"><div class="search-query"><svg viewBox="0 0 24 24" width="21" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>coffee delivery dubai</div><div class="search-result"><b>Sponsored</b><small>Roast Coffee &nbsp; / &nbsp; Online store</small><strong>Fresh Coffee Beans in Dubai</strong><span>Choose your roast. Get freshly roasted beans delivered to your door.</span></div></div>
+          <svg class="pointer" viewBox="0 0 90 100"><path d="M10 6 81 56 52 59 69 86 51 96 34 67 15 89Z" fill="#101326" stroke="white" stroke-width="5" stroke-linejoin="round"/></svg>
+          <span class="sample">Sample ad</span>
+        </div>
+        <div class="channel-copy">
+          <small>01 / 04 &nbsp; &mdash; &nbsp; Google Ads</small>
+          <h3>Reach people ready to buy</h3>
+          <p>We match your offer to the words customers type into Google, then track which searches lead to calls and orders.</p>
           <ul><li>High-intent search campaigns</li><li>Shopping and Performance Max where suitable</li><li>Search-term and conversion analysis</li></ul>
-        </article>
-        <article class="channel" id="meta" data-reveal>
-          <p class="channel-type">Social discovery</p>
-          <h3>Meta Ads</h3>
-          <p>Build demand on Facebook and Instagram, then re-engage people who have interacted with your brand.</p>
+        </div>
+      </article>
+
+      <article class="channel" id="meta" aria-label="Meta Ads">
+        <div class="demo" aria-hidden="true">
+          <div class="feed-demo"><b>Roast Coffee</b><small>Sponsored</small><div class="ad-poster"><strong>Fresh<br>roast.<br>Daily.</strong><svg viewBox="0 0 210 180" aria-hidden="true"><ellipse cx="105" cy="160" rx="75" ry="8" fill="#652300" opacity=".19"/><g transform="rotate(10 105 92)"><path fill="#451c0a" d="M55 12h100l11 142-20 10H49Z"/><path fill="#ffefcf" d="M55 12h100l-8 12 3 140H43L60 26Z"/><path d="M55 16h96M60 25h87" stroke="#cca984"/><circle cx="99" cy="83" r="38" fill="#e54a12"/><text x="99" y="99" fill="white" text-anchor="middle" font-family="Mango" font-size="42" font-weight="700">ROAST</text><text x="99" y="143" text-anchor="middle" fill="#451c0a" font-size="9" letter-spacing="2">COFFEE</text></g></svg></div><b>Shop now &nbsp; &#8599;</b></div>
+          <svg class="pointer" viewBox="0 0 90 100"><path d="M10 6 81 56 52 59 69 86 51 96 34 67 15 89Z" fill="#101326" stroke="white" stroke-width="5" stroke-linejoin="round"/></svg>
+          <span class="sample">Sample ad</span>
+        </div>
+        <div class="channel-copy">
+          <small>02 / 04 &nbsp; &mdash; &nbsp; Meta Ads</small>
+          <h3>Turn a scroll into a sale</h3>
+          <p>We test different ways to show your offer on Instagram and Facebook, then bring interested shoppers back to finish their purchase.</p>
           <ul><li>Creative and audience testing</li><li>Lead, sale and retargeting campaigns</li><li>Landing-page and lead-form review</li></ul>
-        </article>
-        <article class="channel" id="linkedin" data-reveal>
-          <p class="channel-type">B2B acquisition</p>
-          <h3>LinkedIn Ads</h3>
-          <p>Reach buyers by job role, industry, company or seniority to support a focused B2B campaign.</p>
+        </div>
+      </article>
+
+      <article class="channel" id="linkedin" aria-label="LinkedIn Ads">
+        <div class="demo" aria-hidden="true">
+          <div class="feed-demo"><b>Roast for Business</b><small>Promoted</small><div class="ad-poster report"><strong>Better coffee<br>at work.</strong><svg viewBox="0 0 110 100" fill="#fff"><path d="M8 30h72v32a36 33 0 0 1-72 0Z"/><path fill="none" stroke="#fff" stroke-width="7" d="M78 38Q116 39 95 64L76 70M25 22Q15 12 25 3M45 22Q35 12 45 3M65 22Q55 12 65 3"/></svg></div><b>Get the office coffee guide &nbsp; &#8599;</b></div>
+          <svg class="pointer" viewBox="0 0 90 100"><path d="M10 6 81 56 52 59 69 86 51 96 34 67 15 89Z" fill="#101326" stroke="white" stroke-width="5" stroke-linejoin="round"/></svg>
+          <span class="sample">Sample ad</span>
+        </div>
+        <div class="channel-copy">
+          <small>03 / 04 &nbsp; &mdash; &nbsp; LinkedIn Ads</small>
+          <h3>Get in front of decision makers</h3>
+          <p>We reach buyers by role, industry and company, then check with your sales team to see which leads became meetings.</p>
           <ul><li>Role and account targeting</li><li>Lead forms and sponsored content</li><li>Lead quality and pipeline review</li></ul>
-        </article>
-        <article class="channel" id="tiktok" data-reveal>
-          <p class="channel-type">Short-form video</p>
-          <h3>TikTok Ads</h3>
-          <p>Use short, native-feeling videos to introduce your offer and see which angles hold attention.</p>
+        </div>
+      </article>
+
+      <article class="channel" id="tiktok" aria-label="TikTok Ads">
+        <div class="demo" aria-hidden="true">
+          <div class="reel-demo"><b>For You</b><svg viewBox="0 0 210 180" aria-hidden="true"><ellipse cx="105" cy="160" rx="75" ry="8" fill="#652300" opacity=".19"/><g transform="rotate(10 105 92)"><path fill="#451c0a" d="M55 12h100l11 142-20 10H49Z"/><path fill="#ffefcf" d="M55 12h100l-8 12 3 140H43L60 26Z"/><path d="M55 16h96M60 25h87" stroke="#cca984"/><circle cx="99" cy="83" r="38" fill="#e54a12"/><text x="99" y="99" fill="white" text-anchor="middle" font-family="Mango" font-size="42" font-weight="700">ROAST</text><text x="99" y="143" text-anchor="middle" fill="#451c0a" font-size="9" letter-spacing="2">COFFEE</text></g></svg><strong>Morning ritual.</strong><small>@roast &nbsp; &middot; &nbsp; Sponsored</small></div>
+          <svg class="pointer" viewBox="0 0 90 100"><path d="M10 6 81 56 52 59 69 86 51 96 34 67 15 89Z" fill="#101326" stroke="white" stroke-width="5" stroke-linejoin="round"/></svg>
+          <span class="sample">Sample ad</span>
+        </div>
+        <div class="channel-copy">
+          <small>04 / 04 &nbsp; &mdash; &nbsp; TikTok Ads</small>
+          <h3>Show your product in action</h3>
+          <p>We test short videos with different opening shots and offers, then follow viewers from the first few seconds to checkout.</p>
           <ul><li>Hook and format testing</li><li>Prospecting and retargeting</li><li>Watch time and conversion review</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="section navy" id="campaign-goals" aria-labelledby="goals-title">
+      <div class="wrap">
+        <p class="eyebrow">Your campaign goal</p>
+        <h2 id="goals-title">What do you want <span>from your ads?</span></h2>
+        <div class="goal-tabs" data-goal-tabs hidden>
+          <button type="button" id="tab-leads" data-panel="goal-leads"><small aria-hidden="true">01</small>Qualified leads</button>
+          <button type="button" id="tab-sales" data-panel="goal-sales"><small aria-hidden="true">02</small>Online sales</button>
+          <button type="button" id="tab-pipeline" data-panel="goal-pipeline"><small aria-hidden="true">03</small>B2B pipeline</button>
+        </div>
+        <article class="goal-panel" id="goal-leads">
+          <svg class="goal-art" aria-hidden="true" viewBox="0 0 480 350"><defs><linearGradient id="g0-fire" x2=".65" y2="1"><stop offset="0" stop-color="#ffda82"/><stop offset="0.5" stop-color="#ff8c0a"/><stop offset="1" stop-color="#e94a00"/></linearGradient><linearGradient id="g0-snow" x2=".65" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f1f2f8"/><stop offset="1" stop-color="#a4abc1"/></linearGradient><linearGradient id="g0-copper" x2=".65" y2="1"><stop offset="0" stop-color="#ff9d27"/><stop offset="0.5" stop-color="#d04500"/><stop offset="1" stop-color="#822400"/></linearGradient><linearGradient id="g0-steel" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#dadeef"/><stop offset="1" stop-color="#555d74"/></linearGradient></defs><g fill="none" stroke="#fff" opacity=".2"><ellipse cx="235" cy="175" rx="222" ry="112" transform="rotate(-21 235 175)"/><ellipse cx="235" cy="175" rx="222" ry="112" transform="rotate(21 235 175)" stroke-dasharray="3 6"/></g><path fill="#ff981c" d="M65 54q0 18 18 18-18 0-18 18 0-18-18-18 18 0 18-18M406 229q0 25 25 25-25 0-25 25 0-25-25-25 25 0 25-25"/><circle cx="65" cy="246" r="5" fill="white"/><g transform="rotate(-13 210 178)">
+<ellipse cx="192" cy="177" rx="116" ry="136" fill="url(#g0-copper)" />
+<ellipse cx="212" cy="177" rx="116" ry="136" fill="url(#g0-fire)"/>
+<ellipse cx="212" cy="177" rx="113" ry="133" fill="none" stroke="#ffda90" stroke-width="2"/>
+<ellipse cx="212" cy="177" rx="88.39999999999999" ry="104" fill="url(#g0-snow)"/><ellipse cx="212" cy="177" rx="66.3" ry="78" fill="url(#g0-fire)"/><ellipse cx="212" cy="177" rx="44.199999999999996" ry="52" fill="url(#g0-snow)"/><ellipse cx="212" cy="177" rx="22.099999999999998" ry="26" fill="url(#g0-fire)"/></g>
+<g class="dart" transform="translate(212 177) rotate(-34)">
+<path d="M0 0 44-20 37 0 44 20Z" fill="url(#g0-snow)"/><path d="M0 0H37L44 20Z" fill="#a0a6b8"/>
+<rect x="32" y="-6" width="181" height="12" rx="5" fill="url(#g0-steel)"/>
+<path d="M135-6 176-39H234L197-6Z" fill="url(#g0-fire)"/><path d="M135 6 176 39H234L197 6Z" fill="url(#g0-copper)"/></g></svg>
+          <div><h3>Book more appointments</h3><p>We match search ads to your services and give visitors a direct way to call or book. Your sales team tells us which enquiries became customers.</p>
+            <dl><div><dt>Channels</dt><dd>Google Search and Meta</dd></div><div><dt>We track</dt><dd>Cost per qualified lead and bookings</dd></div></dl>
+          </div>
+        </article>
+        <article class="goal-panel" id="goal-sales">
+          <svg class="goal-art" aria-hidden="true" viewBox="0 0 480 350"><defs><linearGradient id="g1-fire" x2=".65" y2="1"><stop offset="0" stop-color="#ffda82"/><stop offset="0.5" stop-color="#ff8c0a"/><stop offset="1" stop-color="#e94a00"/></linearGradient><linearGradient id="g1-snow" x2=".65" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f1f2f8"/><stop offset="1" stop-color="#a4abc1"/></linearGradient><linearGradient id="g1-copper" x2=".65" y2="1"><stop offset="0" stop-color="#ff9d27"/><stop offset="0.5" stop-color="#d04500"/><stop offset="1" stop-color="#822400"/></linearGradient><linearGradient id="g1-steel" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#dadeef"/><stop offset="1" stop-color="#555d74"/></linearGradient></defs><g fill="none" stroke="#fff" opacity=".2"><ellipse cx="235" cy="175" rx="222" ry="112" transform="rotate(-21 235 175)"/><ellipse cx="235" cy="175" rx="222" ry="112" transform="rotate(21 235 175)" stroke-dasharray="3 6"/></g><path fill="#ff981c" d="M65 54q0 18 18 18-18 0-18 18 0-18-18-18 18 0 18-18M406 229q0 25 25 25-25 0-25 25 0-25-25-25 25 0 25-25"/><circle cx="65" cy="246" r="5" fill="white"/><g transform="rotate(-10 230 180)"><path d="M115 110 305 95 362 278 115 300Z" fill="url(#g1-copper)"/>
+<path d="M115 110H295L316 297Q316 306 305 306H98Q87 306 88 295Z" fill="url(#g1-fire)" stroke="#ffb953" stroke-width="2"/>
+<path d="M149 135V91a55 55 0 0 1 110 0v44" stroke="url(#g1-snow)" fill="none" stroke-width="14" stroke-linecap="round"/>
+<path d="m166 214 26 26 53-58" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="339" cy="237" r="58" fill="url(#g1-snow)"/><circle cx="339" cy="237" r="50" fill="none" stroke="#abaebc" stroke-width="3"/><path d="M355 215h-22a11 11 0 0 0 0 22h12a11 11 0 0 1 0 22h-23m17-53v62" stroke="#eb7904" fill="none" stroke-width="7"/></svg>
+          <div><h3>Bring shoppers back to checkout</h3><p>We feature your best sellers in shopping ads and show returning visitors the products they viewed. We test offers against completed orders.</p>
+            <dl><div><dt>Channels</dt><dd>Google Shopping, Meta and TikTok</dd></div><div><dt>We track</dt><dd>Cost per order and return on ad spend</dd></div></dl>
+          </div>
+        </article>
+        <article class="goal-panel" id="goal-pipeline">
+          <svg class="goal-art" aria-hidden="true" viewBox="0 0 480 350"><defs><linearGradient id="g2-fire" x2=".65" y2="1"><stop offset="0" stop-color="#ffda82"/><stop offset="0.5" stop-color="#ff8c0a"/><stop offset="1" stop-color="#e94a00"/></linearGradient><linearGradient id="g2-snow" x2=".65" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#f1f2f8"/><stop offset="1" stop-color="#a4abc1"/></linearGradient><linearGradient id="g2-copper" x2=".65" y2="1"><stop offset="0" stop-color="#ff9d27"/><stop offset="0.5" stop-color="#d04500"/><stop offset="1" stop-color="#822400"/></linearGradient><linearGradient id="g2-steel" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#dadeef"/><stop offset="1" stop-color="#555d74"/></linearGradient></defs><g fill="none" stroke="#fff" opacity=".2"><ellipse cx="235" cy="175" rx="222" ry="112" transform="rotate(-21 235 175)"/><ellipse cx="235" cy="175" rx="222" ry="112" transform="rotate(21 235 175)" stroke-dasharray="3 6"/></g><path fill="#ff981c" d="M65 54q0 18 18 18-18 0-18 18 0-18-18-18 18 0 18-18M406 229q0 25 25 25-25 0-25 25 0-25-25-25 25 0 25-25"/><circle cx="65" cy="246" r="5" fill="white"/><g transform="translate(0 8)"><g transform="translate(242 62)"><path d="M0 0 75-25 123-5 48 21Z" fill="white"/><path d="M0 0 48 21v200L0 200Z" fill="#969db5"/><path d="M48 21 123-5v200l-75 26Z" fill="url(#g2-snow)"/><g transform="translate(61 36) skewY(-19)" fill="#30364c"><path transform="translate(0 0)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 28)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 56)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 84)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 112)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 140)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/></g></g><g transform="translate(105 130)"><path d="M0 0 75-25 123-5 48 21Z" fill="white"/><path d="M0 0 48 21v140L0 140Z" fill="#969db5"/><path d="M48 21 123-5v140l-75 26Z" fill="url(#g2-snow)"/><g transform="translate(61 36) skewY(-19)" fill="#30364c"><path transform="translate(0 0)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 28)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 56)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 84)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/></g></g><g transform="translate(178 165)"><path d="M0 0 75-25 123-5 48 21Z" fill="#ffc167"/><path d="M0 0 48 21v130L0 130Z" fill="url(#g2-copper)"/><path d="M48 21 123-5v130l-75 26Z" fill="url(#g2-fire)"/><g transform="translate(61 36) skewY(-19)" fill="white"><path transform="translate(0 0)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 28)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/><path transform="translate(0 56)" d="M0 0h11v15H0zM20 0h11v15H20zM40 0h11v15H40z"/></g></g><path d="m64 121 66-63 32 21 48-54m-36 0h36v35" stroke="#ff9518" stroke-width="12" fill="none" stroke-linejoin="round"/></g></svg>
+          <div><h3>Meet the right decision makers</h3><p>We target the companies and roles you want to reach, then use feedback from sales calls to refine the next audience.</p>
+            <dl><div><dt>Channels</dt><dd>LinkedIn and Google Search</dd></div><div><dt>We track</dt><dd>Qualified meetings and sales opportunities</dd></div></dl>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="section soft" id="approach" aria-labelledby="approach-title">
-      <div class="wrap approach-grid">
-        <div class="section-copy" data-reveal>
-          <p class="eyebrow">Campaign management</p>
-          <h2 id="approach-title">From audit to optimization.</h2>
-          <p>Establish a baseline, launch with clear hypotheses and make budget decisions using the results.</p>
-          <a class="button button-outline" href="https://allianzemedia.com/contact/">Discuss your campaign</a>
+    <section class="section" id="approach" aria-labelledby="approach-title">
+      <div class="wrap">
+        <div class="process-intro">
+          <div><p class="eyebrow">Campaign management</p>
+          <h2 id="approach-title">How we run <span>your campaigns</span></h2></div>
+          <a class="button" href="https://allianzemedia.com/contact/">Discuss your campaign</a>
         </div>
         <ol class="steps">
-          <li data-reveal><div><h3>Audit and plan</h3><p>Review account history, market, offer and landing pages. Agree on your primary conversion and a testing budget.</p></div></li>
-          <li data-reveal><div><h3>Set up tracking</h3><p>Define events for forms, calls or purchases. Validate reporting and decide which lead or sales data can guide optimization.</p></div></li>
-          <li data-reveal><div><h3>Launch and learn</h3><p>Test a small set of audiences, messages and formats. Review what drives qualified actions before scaling spend.</p></div></li>
-          <li data-reveal><div><h3>Optimize and report</h3><p>Refine creative, audiences, placements and budget. Share what changed, what the data shows and what to test next.</p></div></li>
+          <li><svg viewBox="0 0 96 96" aria-hidden="true" fill="white" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="12" width="55" height="68" rx="5"/><path d="M26 26h32M26 38h17M26 50h9"/><circle cx="59" cy="55" r="21" fill="#ff9824"/><path d="m74 70 16 16" stroke-width="9"/><path d="M49 55a10 10 0 0 1 10-10" stroke="white"/></svg>
+            <h3>Audit and plan</h3><p>We review past spend and agree on a budget and target cost per customer.</p></li>
+          <li><svg viewBox="0 0 96 96" aria-hidden="true" fill="white" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="15" width="80" height="59" rx="7"/><path d="M6 31h80M15 23h1m8 0h1m8 0h1M17 55h12l6-13 8 22 6-10h9"/><path d="M58 43 90 63 76 66 85 83 74 89 65 71 55 81Z" fill="#ff9824"/></svg>
+            <h3>Set up tracking</h3><p>We test the path from ad click to phone call, form submission or purchase.</p></li>
+          <li><svg viewBox="0 0 96 96" aria-hidden="true" fill="white" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M39 39Q10 38 8 66l23-5M58 57q0 27-28 31l7-23" fill="#ff9824"/><path d="M24 55Q44 10 86 9 85 51 41 71Z"/><path d="M59 15Q71 26 80 36 86 22 86 9Z" fill="#ff9824"/><circle cx="55" cy="40" r="9" fill="#ff9824"/><path d="M24 68 9 83m23-8-9 10m-6-24-9 9" stroke="#ec7800"/></svg>
+            <h3>Launch and test</h3><p>We compare audiences, offers and creative to see which ads bring in customers.</p></li>
+          <li><svg viewBox="0 0 96 96" aria-hidden="true" fill="white" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 83h81"/><path d="M14 83V61h15v22M39 83V48h15v35"/><path d="M64 83V31h15v52Z" fill="#ff9824"/><path d="m9 47 23-20 13 6 31-23M58 10h18v16"/></svg>
+            <h3>Refine and report</h3><p>We move spend to the strongest campaigns and show you what changed and why.</p></li>
         </ol>
-      </div>
-    </section>
-
-    <section class="section wrap" aria-labelledby="deliverables-title">
-      <div class="section-heading" data-reveal>
-        <div>
-          <p class="eyebrow">What you get</p>
-          <h2 id="deliverables-title">Clear plans and useful reporting.</h2>
-        </div>
-        <p>See what launched, how it performed and where the team is focusing next.</p>
-      </div>
-      <div class="deliverables">
-        <article data-reveal><h3>Media and testing plan</h3><p>Campaign objectives, audience recommendations, channel mix, creative angles and an initial budget split.</p></article>
-        <article data-reveal><h3>Conversion tracking plan</h3><p>A list of the events that count as success, how to validate them and which platforms report them.</p></article>
-        <article data-reveal><h3>Performance reporting</h3><p>Spend, qualified leads or revenue, efficiency metrics and the actions taken based on the results.</p></article>
       </div>
     </section>
 
     <section class="section navy results" id="results" aria-labelledby="results-title">
       <div class="wrap">
-        <div class="section-heading" data-reveal>
+        <div class="section-heading">
           <div>
-            <p class="eyebrow">Client results</p>
-            <h2 id="results-title">What the campaigns delivered.</h2>
+            <p class="eyebrow">Our work</p>
+            <h2 id="results-title">Client <span>results</span></h2>
           </div>
-          <p>Performance outcomes reported by Allianze Media for selected client campaigns.</p>
+          <p>Three campaigns across retail, healthcare and local services.</p>
         </div>
         <div class="results-grid">
-          <article class="featured-case" data-reveal>
-            <div>
-              <p class="case-category">UAE e-commerce</p>
-              <h3>Alebdaa Alraqamy</h3>
-              <p>Google and Meta campaigns helped the electronics retailer grow monthly revenue over three months.</p>
-              <a class="text-link" href="https://allianzemedia.com/">View Allianze Media’s published results</a>
-            </div>
-            <div class="revenue-chart" role="group" aria-label="Monthly revenue comparison">
-              <div><span>Start</span><div class="bar"><i class="bar-start"></i></div><strong>AED 50K</strong></div>
-              <div><span>After three months</span><div class="bar"><i></i></div><strong>AED 300K</strong></div>
-            </div>
-          </article>
-          <article class="case-card" data-reveal>
-            <p class="case-category">Healthcare</p>
-            <h3>Healthcarebia</h3>
-            <strong>12× ROAS</strong>
-            <p>Reported for Google and Meta lead generation campaigns.</p>
-          </article>
-          <article class="case-card" data-reveal>
-            <p class="case-category">Service business</p>
-            <h3>Maxguard</h3>
-            <strong>300+ monthly leads</strong>
-            <p>Reported across a program that included Google Ads, Meta Ads and local search.</p>
-          </article>
+
+          <article><img loading="lazy" src="assets/Alebdaa.webp" alt="Alebdaa Alraqamy"><h3>Alebdaa Alraqamy</h3><p>Monthly revenue grew from AED 50,000 to AED 300,000 in three months with Google and Meta ads.</p></article>
+          <article><img loading="lazy" src="assets/Healthcarebia.webp" alt="Healthcarebia"><h3>Healthcarebia</h3><p>Google and Meta lead generation campaigns returned 12 times the ad spend.</p></article>
+          <article><img loading="lazy" src="assets/Maxguard.webp" alt="Maxguard"><h3>Maxguard</h3><p>Google Ads, Meta Ads and local search together brought in over 300 leads a month.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section wrap faq" aria-labelledby="faq-title">
-      <div class="section-copy" data-reveal>
+      <div class="section-copy">
         <p class="eyebrow">Before you start</p>
-        <h2 id="faq-title">Performance marketing FAQs.</h2>
+        <h2 id="faq-title">Common <span>questions</span></h2>
+          <svg class="conversation" viewBox="0 0 360 190" aria-hidden="true">
+<g transform="rotate(-9 120 86)" stroke="#010417" stroke-width="3" stroke-linejoin="round">
+<path fill="#010417" d="M15 76Q15 19 104 19T193 76Q193 133 106 133L51 159 57 126Q15 114 15 76Z"/>
+<path fill="#ff941e" d="M12 68Q12 11 101 11T190 68Q190 125 103 125L48 151 54 118Q12 106 12 68Z"/>
+<path d="M77 53C77 26 125 26 125 52 125 70 101 67 101 83" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="101" cy="101" r="6" fill="#010417"/></g>
+<g transform="rotate(8 229 112)" stroke="#010417" stroke-width="3" stroke-linejoin="round">
+<path fill="#010417" d="M151 111Q151 65 228 65T305 111Q305 134 277 149L284 177 244 158Q151 164 151 111Z"/>
+<path fill="white" d="M147 104Q147 58 224 58T301 104Q301 127 273 142L280 170 240 151Q147 157 147 104Z"/>
+<circle cx="196" cy="105" r="7"/><circle cx="223" cy="105" r="7"/><circle cx="250" cy="105" r="7"/></g>
+<path d="M292 47l13-24m2 36 25-14m-16 32 26-2" fill="none" stroke="#f08210" stroke-width="5" stroke-linecap="round"/></svg>
       </div>
-      <div class="faq-list" data-reveal>
-        <details><summary>Can you work with existing ad accounts?</summary><p>Yes. Reviewing past campaigns and tracking helps identify what to keep, where spend is going and what to test first.</p></details>
+      <div class="faq-list">
+        <details open><summary>Can you work with existing ad accounts?</summary><p>Yes. We review your campaign history and check how you track sales and enquiries. We keep what works and flag where your budget could go further.</p></details>
         <details><summary>How much budget do I need to start?</summary><p>It depends on your market, audience and conversion goal. The audit can help define an initial testing budget and the data needed before increasing spend.</p></details>
-        <details><summary>What is the difference between ROAS and cost per lead?</summary><p>ROAS compares the revenue attributed to advertising with the amount spent. Cost per lead divides ad spend by the number of leads. Lead quality and downstream sales help put that cost in context.</p></details>
+        <details><summary>How does ROAS differ from cost per lead?</summary><p>ROAS compares the revenue attributed to advertising with the amount spent. Cost per lead divides ad spend by the number of leads. Lead quality and downstream sales help put that cost in context.</p></details>
         <details><summary>Can we improve the landing page as well?</summary><p>We can review message consistency, form length, mobile experience and the main call to action, then identify practical tests for the page receiving paid traffic.</p></details>
         <details><summary>What should I bring to the growth audit?</summary><p>Share your website, main growth goal, target market and any campaign or budget information you have. Existing results give us a starting point for the conversation.</p></details>
       </div>
     </section>
 
     <section class="contact-band" aria-labelledby="contact-title">
-      <div class="wrap contact-grid" data-reveal>
+      <div class="wrap contact-grid">
         <div>
-          <h2 id="contact-title">What could your ad budget do better?</h2>
+          <h2 id="contact-title">Let’s talk about your campaign</h2>
           <p>Tell us where you want to grow and we’ll discuss what to test first.</p>
         </div>
         <a class="button button-navy" href="https://allianzemedia.com/contact/">Get a free growth audit</a>
@@ -243,16 +239,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-row">
-      <a class="brand" href="https://allianzemedia.com/">
-        <img src="assets/allianze-logo.png" alt="Allianze Media" width="792" height="200" loading="lazy">
-      </a>
-      <nav class="footer-links" aria-label="Company links">
-        <a href="https://allianzemedia.com/services/">All services</a>
-        <a href="mailto:info@allianzemedia.com">info@allianzemedia.com</a>
-        <a href="tel:+971564081489">+971 56 408 1489</a>
-      </nav>
-    </div>
+    <img src="assets/footer.png" width="1916" height="1220" alt="Allianze Media - Start Bold. Ready to turn your ad spend into measurable growth? We are always ready to connect, understand your goals, and build campaigns that perform. Copyright Allianze Media.">
   </footer>
 </body>
 </html>

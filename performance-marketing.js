@@ -1,22 +1,18 @@
-const hero = document.querySelector('[data-hero]');
-const replay = hero.querySelector('[data-play-animation]');
-const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-function updateMotionPreference() {
-  replay.textContent = motionPreference.matches ? 'Play chart animation' : 'Replay chart animation';
-  if (motionPreference.matches) hero.classList.remove('is-playing', 'is-replaying');
+const menu = document.querySelector('.menu');
+const nav = document.getElementById('navigation');
+function toggleMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
 }
-
-replay.hidden = false;
-updateMotionPreference();
-motionPreference.addEventListener('change', updateMotionPreference);
-if (!motionPreference.matches) hero.classList.add('is-playing');
-
-replay.addEventListener('click', () => {
-  hero.classList.remove('is-playing');
-  // Flush the previous animation so the bars restart on every click.
-  void hero.offsetWidth;
-  hero.classList.add('is-playing', 'is-replaying');
+menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) toggleMenu(false);
 });
 
 const goalTabs = document.querySelector('[data-goal-tabs]');
@@ -61,13 +57,22 @@ goalTabs.addEventListener('keydown', event => {
   tabs[next].focus();
 });
 
-if ('IntersectionObserver' in window && !motionPreference.matches) {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(({ isIntersecting, target }) => {
-      if (!isIntersecting) return;
-      target.classList.add('is-visible');
-      observer.unobserve(target);
-    });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('[data-reveal]').forEach(element => observer.observe(element));
+
+const platforms = [...document.querySelectorAll('.platforms a')];
+function showPlatform() {
+  const current = platforms.find(link => link.hash === location.hash) || platforms[0];
+  platforms.forEach(link => {
+    const selected = link === current;
+    if (selected) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+    document.getElementById(link.hash.slice(1)).hidden = !selected;
+  });
 }
+platforms.forEach(link => link.addEventListener('click', event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.replaceState(null, '', link.hash);
+  showPlatform();
+}));
+window.addEventListener('hashchange', showPlatform);
+showPlatform();
