@@ -17,6 +17,9 @@
 .startbold { display:block; }
 .footer .col-3 { flex:1; }
 .footer .brandname { font-size:min(21vw,390px); }
+.lrr-main-copy, .lrr-item-copy, .lrr-process-intro, .lrr-process-card-copy {
+  text-align: justify;
+}
 @media(max-width:1024px) {
   #header .header-menu-box { background:var(--black); }
   #header.menu-open .header-menu-box { right:0; }
