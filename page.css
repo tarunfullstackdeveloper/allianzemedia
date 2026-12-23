@@ -4,12 +4,12 @@
   font-weight: 700;
   font-display: swap;
 }
-@font-face {
-  font-family: Inter;
+/* @font-face {
+  font-family: Manrope;
   src: url("assets/inter-latin.woff2") format("woff2");
   font-weight: 400 800;
   font-display: swap;
-}
+} */
 #header button { border: 0; }
 #header button.menu-open { background: transparent; }
 #header.menu-open { backdrop-filter: none; animation: none; }
@@ -27,7 +27,7 @@
   #footer .startbold h2 { font-size:min(19vw,85px); }
 }
 
-main { font:400 16px/1.5 Inter,Arial,sans-serif; }
+main { font:400 16px/1.5 Manrope,Arial,sans-serif; }
 main :is(h1,h2,h3,.la-title) {
   font-family:MangoGrotesque,Impact,sans-serif !important;
   text-transform:uppercase !important;
@@ -244,7 +244,7 @@ main .lrr-access .la-expanded h3 {
 }
 .platform-logos li {
   gap: .38em;
-  font: 700 clamp(22px, 2.1vw, 40px)/1.25 Inter, sans-serif;
+  font: 700 clamp(22px, 2.1vw, 40px)/1.25 Manrope, sans-serif;
   letter-spacing: -.045em;
 }
 .platform-logos svg { width: 1.25em; height: 1.25em; fill: currentColor; }
