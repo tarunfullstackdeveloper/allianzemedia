@@ -70,14 +70,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const rect = list.getBoundingClientRect();
     const height = window.innerHeight;
     const offset = parseFloat(getComputedStyle(list, '::before').top);
-    const cursor = height * .78 - offset;
+    const revealDelay = height * .1;
+    const cursor = height * .78 - revealDelay - offset;
     const progress = (cursor - rect.top) / Math.max(1, rect.height - offset);
-    const positions = steps.map(step => step.getBoundingClientRect());
+    // Use layout positions so the animated translation cannot shift the trigger.
+    const positions = steps.map(step => {
+      const top = rect.top + step.offsetTop;
+      return {top, bottom: top + step.offsetHeight};
+    });
     list.style.setProperty('--progress', Math.max(0, Math.min(1, progress)));
     positions.forEach(({top, bottom}, index) => {
       const step = steps[index];
       step.classList.toggle('is-reached', top <= cursor);
-      step.classList.toggle('is-upcoming', top >= height);
+      step.classList.toggle('is-upcoming', top >= height - revealDelay);
       step.classList.toggle('is-past', bottom < height * .18);
     });
   }
@@ -135,4 +140,77 @@ document.addEventListener('DOMContentLoaded', () => {
   search.addEventListener('input', () => showQuestions('all'));
   faq.querySelector('.faq-tools').hidden = false;
   showQuestions('all');
+});
+
+// Reveal the studio photo on entry, then let it move behind the copy.
+document.addEventListener('DOMContentLoaded', () => {
+  const backdrop = document.querySelector('.why-backdrop');
+  if (!backdrop) return;
+
+  let frame = 0;
+  function renderBackdrop() {
+    frame = 0;
+    const {top, height} = backdrop.getBoundingClientRect();
+    const viewport = window.innerHeight;
+    const progress = Math.max(0, Math.min(1, (viewport - top) / (viewport + height)));
+    const crop = Math.max(0, 1 - progress * 2);
+    // Limit travel to the image overhang and the part outside the viewport.
+    const travel = Math.min(300, height * .4);
+    // On tall phones, keep moving while the entire photo is in view.
+    const overhang = height * .09;
+    const visibleFraction = (viewport - height) / (viewport + height);
+    const limit = visibleFraction > 0 ? Math.min(travel, overhang / visibleFraction) : travel;
+    const shift = (2 * progress - 1) * limit;
+
+    backdrop.style.setProperty('--crop-x', (crop * 25) + '%');
+    backdrop.style.setProperty('--crop-y', (crop * 10) + '%');
+    backdrop.style.setProperty('--curve', (crop * 4) + '%');
+    backdrop.style.setProperty('--shift', shift + 'px');
+  }
+
+  function scheduleBackdrop() {
+    if (!frame) frame = requestAnimationFrame(renderBackdrop);
+  }
+
+  renderBackdrop();
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) {
+      window.addEventListener('scroll', scheduleBackdrop, { passive: true });
+    } else {
+      window.removeEventListener('scroll', scheduleBackdrop);
+    }
+    scheduleBackdrop();
+  }, { rootMargin: '180px' });
+  visibility.observe(backdrop);
+  new ResizeObserver(scheduleBackdrop).observe(backdrop);
+  window.addEventListener('resize', scheduleBackdrop);
+});
+
+// The wrappers stay in place so the reveal never changes its own scroll trigger.
+document.addEventListener('DOMContentLoaded', () => {
+  const link = document.querySelector('.process-connect');
+  if (!link) return;
+  const parts = Array.from(link.children);
+  const mobile = matchMedia('(max-width: 640px)');
+  let frame = 0;
+  function update() {
+    frame = 0;
+    const range = innerHeight * (mobile.matches ? .3 : .4);
+    const positions = parts.map(part => part.getBoundingClientRect().top);
+    positions.forEach((top, i) => {
+      const t = Math.min(1, Math.max(0, (innerHeight - top) / range));
+      const eased = t < .5 ? 4 * t ** 3 : 1 - 4 * (1 - t) ** 3;
+      parts[i].style.setProperty('--reveal', eased);
+    });
+  }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(update);
+  }
+  update();
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) window.addEventListener('scroll', schedule, { passive:true });
+    else window.removeEventListener('scroll', schedule);
+    schedule();
+  }, {rootMargin: '150px'}).observe(link);
+  window.addEventListener('resize', schedule);
 });

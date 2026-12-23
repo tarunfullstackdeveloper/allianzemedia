@@ -1019,7 +1019,7 @@
 }
 
 .social-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 0; margin-top: 26px; }
-.social-links a { font-size: clamp(12px, 1vw, 16px); font-weight: 700; }
+.social-links a { font-size: clamp(12px, 1vw, 16px); font-weight: 700; font-family: Manrope;}
 .social-links a:first-child { padding-right: 18px; color: var(--primary); }
 .social-links a + a { border-left: 1px solid var(--lrr-line); padding-left: 18px; }
 .social-links a:hover { text-decoration: underline; text-underline-offset: 5px; }
@@ -1034,7 +1034,7 @@
   font-size: clamp(14px, 1.25vw, 20px);
   text-align: center;
 }
-.social-trust li { flex: 1; padding: 4px 16px; text-wrap: balance; }
+.social-trust li { flex: 1; padding: 4px 16px; text-wrap: balance;font-family: Manrope; }
 .social-trust li:nth-child(2) { flex: 1.2; }
 .social-trust li + li { border-left: 1px solid var(--lrr-line); }
 .social-stars { color: var(--primary); letter-spacing: 2px; margin-right: 6px; }
@@ -1209,7 +1209,7 @@
     padding:72px clamp(24px,6vw,100px);
     width:100%;
     box-sizing:border-box;
-    font-family:Inter,Arial,sans-serif;
+    font-family:Manrope,Arial,sans-serif;
     -webkit-font-smoothing:antialiased
 }
 
@@ -1238,7 +1238,7 @@
 
 /* INTRO — Inter */
 .lrr-access .la-intro{
-    font:400 16px/1.65 Inter,Arial,sans-serif;
+    font:400 16px/1.65 Manrope,Arial,sans-serif;
     color:#010417!important;
     max-width:550px;
     margin:0
@@ -1283,7 +1283,7 @@
 
 /* NUMBER — Inter */
 .lrr-access .la-number{
-    font:400 15px/1.5 Inter,Arial,sans-serif;
+    font:400 15px/1.5 Manrope,Arial,sans-serif;
     padding-top:3px
 }
 
@@ -1307,7 +1307,7 @@
 /* TAGLINE — Inter */
 .lrr-access .la-tagline{
     display:block;
-    font:400 15px/1.6 Inter,Arial,sans-serif;
+    font:400 15px/1.6 Manrope,Arial,sans-serif;
     color:#555
 }
 
@@ -1347,7 +1347,7 @@
 /* BODY DESCRIPTION — Inter */
 .lrr-access .la-body{
     padding:0 86px 32px calc(60px + (100% - 150px)/3.1);
-    font:400 16px/1.75 Inter,Arial,sans-serif;
+    font:400 16px/1.75 Manrope,Arial,sans-serif;
     color:#000!important;
     margin:0;
     animation:la-reveal .3s ease
@@ -1521,7 +1521,7 @@
 /* CATEGORY — Inter */
 .lrr-access .la-category{
     display:block;
-    font:400 15px/1.5 Inter,Arial,sans-serif;
+    font:400 15px/1.5 Manrope,Arial,sans-serif;
     margin-bottom:24px;
     color:#000
 }
@@ -1536,7 +1536,7 @@
 .lrr-access .la-bottom p{
     max-width:600px;
     flex:1;
-    font-family:Inter,Arial,sans-serif;
+    font-family:Manrope,Arial,sans-serif;
     font-weight:400
 }
 
@@ -1548,7 +1548,7 @@
     color:#fff!important;
     border-radius:40px;
     padding:15px 20px;
-    font:400 13px/1.3 Inter,Arial,sans-serif;
+    font:400 13px/1.3 Manrope,Arial,sans-serif;
     text-decoration:none;
     transition:background .25s
 }
@@ -1741,7 +1741,7 @@
 
     margin-bottom: 20px;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 12px;
     font-style: normal;
@@ -1807,7 +1807,7 @@
 
     margin: 26px 0 0;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 15px;
 
@@ -1918,7 +1918,7 @@
 
     margin-bottom: 25px;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 16px;
 
@@ -1941,7 +1941,7 @@
 
     padding: 0;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 15px;
 
@@ -2018,7 +2018,7 @@
 
     display: block;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 14px;
 
@@ -2039,7 +2039,7 @@
 
     margin-top: 3px;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 12px;
 
@@ -2096,7 +2096,7 @@
 
     background: transparent !important;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 21px;
 
@@ -2170,7 +2170,7 @@
 
     flex-shrink: 0;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 11px;
 
@@ -2206,7 +2206,7 @@
 
     position: relative;
 
-    font-family: "Inter", sans-serif !important;
+    font-family: "Manrope", sans-serif !important;
 
     font-size: 13px;
 
@@ -3105,7 +3105,7 @@
         1.68;
 
     color:
-        rgba(8,19,31,.67);
+        rgba(8,19,31,.9);
 
 }
 
@@ -3600,7 +3600,7 @@
         1.62;
 
     color:
-        rgba(8,19,31,.67);
+        rgba(8,19,31,.9);
 
 }
 
@@ -3712,6 +3712,7 @@
 
     line-height:
         1;
+    font-family: Manrope;
 
     letter-spacing:
         .05em;
@@ -3992,7 +3993,7 @@
   color:white;
   background:transparent;
   border-radius:30px;
-  font:500 var(--label-size)/1.3 Inter,Arial,sans-serif;
+  font:500 var(--label-size)/1.3 Manrope,Arial,sans-serif;
   padding:11px 16px;
   transition:background .25s, border-color .25s, color .25s;
 }
