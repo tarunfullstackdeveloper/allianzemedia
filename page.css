@@ -37,8 +37,8 @@ main :is(h1,h2,h3,.la-title) {
 #lrr-home-story .lrr-story-left { container-type: inline-size; }
 /* Match the homepage rem scale, with readable minimums on narrow screens. */
 main {
-  --body-size: clamp(16px, 2.6rem, 26px);
-  --copy-size: clamp(16px, 2.35rem, 23px);
+  --body-size: clamp(16px, 2rem, 26px);
+  --copy-size: clamp(16px, 2rem, 23px);
   --label-size: clamp(13px, 1.9rem, 18px);
   --card-size: clamp(36px, 8rem, 76px);
   --section-size: clamp(57px, 14rem, 150px);
@@ -101,12 +101,12 @@ main .lrr-access .la-body { animation:la-reveal .3s ease; }
   main #lrr-mobility-process .lrr-process-title {
     max-width:none; font-size:min(12rem, 14.7cqw, 12vh, 110px);
   }
-  main #lrr-mobility-process .lrr-process-intro { font-size:clamp(16px, min(2.6rem, 2.8vh), 22px); }
+  main #lrr-mobility-process .lrr-process-intro { font-size:clamp(16px, min(2rem, 2vh), 22px); }
   main #lrr-mobility-process .lrr-process-right { container-type:inline-size; }
   main #lrr-mobility-process :is(.lrr-process-card-title,.lrr-process-final-title) {
     font-size:clamp(26px, min(6rem, 11.6cqw, 9vh), 72px);
   }
-  main #lrr-mobility-process .lrr-process-card-copy { font-size:clamp(16px, min(1.6rem, 3vh), 24px); }
+  main #lrr-mobility-process .lrr-process-card-copy { font-size:clamp(14px, min(1.6rem, 3vh), 24px); }
   main #lrr-mobility-process .lrr-process-viewport { height:min(76vh, 690px); max-height:100%; min-height:0; }
 
 }
